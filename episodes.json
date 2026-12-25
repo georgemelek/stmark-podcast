@@ -118,5 +118,17 @@
   "url": "https://github.com/georgemelek/stmark-podcast/releases/download/audio/2026-03-14-0487473f9458d5097a917690.mp3",
   "bytes": 32228773,
   "seconds": 2686
+ },
+ {
+  "id": "import-c66243d89797470ae4546440",
+  "guid": "da705157-c662-43d8-9797-470ae4546440",
+  "title": "Understanding the Liturgy Part 2: Explanation of the Liturgy, The Sanctification of Time",
+  "description": "<p>Understanding the Liturgy Part 2: Explanation of the Liturgy, The Sanctification of Time</p>\n",
+  "is_html": true,
+  "date": "2026-03-14T14:21:51+00:00",
+  "link": "https://podcasters.spotify.com/pod/show/georgemelek/episodes/Understanding-the-Liturgy-Part-2-Explanation-of-the-Liturgy--The-Sanctification-of-Time-e3gebhq",
+  "url": "https://github.com/georgemelek/stmark-podcast/releases/download/audio/2026-03-14-c66243d89797470ae4546440.mp3",
+  "bytes": 40473331,
+  "seconds": 3373
  }
 ]
