@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>St. Mark DC Church Podcast</title>
+    <link>https://www.youtube.com/channel/UC6dLH7goe0xClShsp8BSFcg</link>
+    <description>Sermons by St. Mark DC</description>
+    <language>en</language>
+    <atom:link href="https://georgemelek.github.io/stmark-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>St Mark DC</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://georgemelek.github.io/stmark-podcast/cover.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Christianity" />
+    </itunes:category>
+    <itunes:owner>
+      <itunes:name>St Mark DC</itunes:name>
+    </itunes:owner>
+  </channel>
+</rss>
